@@ -1,0 +1,174 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #1a1a1a;
+}
+
+/* ================= HEADER ================= */
+header {
+    width: 100%;
+    padding: 20px 10vw;
+    background-color: #000537;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#title img {
+    max-height: 60px;
+}
+
+header ul {
+    list-style: none;
+}
+
+header a {
+    text-decoration: none;
+}
+
+#agende-btn {
+    padding: 10px 18px;
+    background-color: #bda140;
+    color: #000537;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+/* ================= MAIN ================= */
+main {
+    display: flex;
+    align-items: flex-start;
+    gap: 3rem;
+    margin: 5vh 10vw 6rem 10vw;
+}
+
+/* ================= ASIDE ================= */
+aside {
+    flex: 0 0 65%;
+    max-width: 65%;
+}
+
+aside h1 {
+    margin-bottom: 25px;
+    font-size: 2rem;
+    color: #000537;
+}
+
+aside h1 span {
+    font-weight: bold;
+}
+
+/* ================= TABELA ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    font-size: 1.1rem;
+}
+
+/* Cabeçalho */
+thead th {
+    padding: 22px;
+    color: #fff;
+    font-size: 1.2rem;
+    text-align: left;
+}
+
+/* Coluna esquerda */
+thead th:first-child,
+tbody td:first-child {
+    background-color: #bda140;
+    color: #ffffff;
+}
+
+/* Coluna direita */
+thead th:last-child,
+tbody td:last-child {
+    background-color: #000537;
+    color: #ffffff;
+}
+
+/* Células */
+td {
+    padding: 22px;
+    vertical-align: top;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+/* ================= ARTICLE ================= */
+.img-container {
+    flex: 0 0 35%;
+    max-width: 35%;
+
+    position: sticky;
+    top: 5rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#imgnews {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Texto lateral */
+.img-container p {
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* ================= FOOTER ================= */
+#footer {
+    width: 100%;
+    padding: 30px 10vw;
+    background-color: #000537;
+    color: #ffffff;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+#footer a {
+    color: #bda140;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ================= RESPONSIVO ================= */
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+    }
+
+    aside,
+    .img-container {
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .img-container {
+        position: static;
+    }
+
+    table {
+        font-size: 1rem;
+    }
+
+    thead th,
+    td {
+        padding: 16px;
+    }
+}
